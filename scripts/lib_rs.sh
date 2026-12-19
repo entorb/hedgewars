@@ -1,6 +1,6 @@
 #!/bin/sh
 # shared helper for chk_rs_*.sh, sourced not run
-cd "$(dirname "$0")/.." || exit 1
+cd "$(dirname "$0")/../rust" || exit 1
 
 # usage: rs_check <required cargo subcommand> <install hint> <command...>
 rs_check() {
