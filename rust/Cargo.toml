@@ -1,0 +1,30 @@
+[workspace]
+
+members = [
+    "chat_sanitizer",
+    "fpnum",
+    "hedgewars-engine",
+    "hedgewars-engine-messages",
+    "hedgewars-network-protocol",
+    "hedgewars-server",
+    "hwphysics",
+    "integral-geometry",
+    "land2d",
+    "land_dump",
+    "landgen",
+    "lfprng",
+    "lib-hedgewars-engine",
+    "lib-hwengine-future",
+    "mapgen",
+    "physfs-rs",
+    "vec2d",
+]
+
+exclude = [
+    "hwrunner",
+    "hedgewars-checker",
+    "theme-editor",
+    "land_dump",
+]
+
+resolver = "2"
